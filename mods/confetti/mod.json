@@ -1,0 +1,7 @@
+{
+  "name": "confetti",
+  "description": "React with 🎉 (or type /celebrate) and confetti rains for everyone in the channel",
+  "server": "server.js",
+  "client": "client.js",
+  "styles": "style.css"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "patchbay",
+  "version": "1.0.0",
+  "description": "The moddable Slack — a full team-chat app you can rewire live",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "ws": "^8.18.0"
+  }
+}

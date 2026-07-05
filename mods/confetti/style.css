@@ -1,0 +1,11 @@
+.confetti-bit {
+  position: fixed; top: -20px; z-index: 999; pointer-events: none;
+  border-radius: 2px; opacity: 0.95;
+  animation: confetti-fall linear forwards;
+}
+@keyframes confetti-fall {
+  to {
+    transform: translateY(110vh) translateX(var(--drift, 0)) rotate(var(--spin, 720deg));
+    opacity: 0.6;
+  }
+}

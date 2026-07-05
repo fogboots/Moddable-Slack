@@ -1,0 +1,7 @@
+{
+  "name": "polls",
+  "description": "Live polls: /poll \"Question\" \"Option A\" \"Option B\" — vote by clicking, results update in realtime",
+  "server": "server.js",
+  "client": "client.js",
+  "styles": "style.css"
+}

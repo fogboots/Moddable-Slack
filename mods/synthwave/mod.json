@@ -1,0 +1,6 @@
+{
+  "name": "synthwave",
+  "description": "🌆 header toggle that reskins the whole app — shows how mods can retheme via the --pb-* CSS tokens",
+  "client": "client.js",
+  "styles": "style.css"
+}

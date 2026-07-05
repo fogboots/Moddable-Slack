@@ -1,0 +1,20 @@
+/* synthwave — retheme the entire app by overriding Patchbay's design tokens. */
+body.theme-synthwave {
+  --pb-bg: #16102A;
+  --pb-rail: #100B20;
+  --pb-panel: #1D1536;
+  --pb-panel-2: #261C44;
+  --pb-border: #3A2C63;
+  --pb-border-soft: #2C2150;
+  --pb-text: #F2EBFF;
+  --pb-text-dim: #A796C9;
+  --pb-text-faint: #6B5B93;
+  --pb-accent: #FF5EA8;
+  --pb-accent-dim: #C94684;
+  --pb-accent-ink: #230012;
+  --pb-info: #5EE8E8;
+  --pb-warn: #FFD25E;
+  --pb-mention: rgba(255, 210, 94, 0.14);
+}
+body.theme-synthwave .presence-dot.on { background: #5EE8E8; box-shadow: 0 0 8px rgba(94, 232, 232, 0.8); }
+body.theme-synthwave .ws-head { background: linear-gradient(180deg, rgba(255, 94, 168, 0.08), transparent); }
